@@ -1,0 +1,6 @@
+b3
+kaca
+kertas_kardus
+logam
+organik
+plastik
